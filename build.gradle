@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'app.dotcurrency.converter'
+    compileSdk 35
+    defaultConfig {
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName '1.3'
+    }
+    sourceSets.main {
+        manifest.srcFile 'android/AndroidManifest.xml'
+        java.srcDirs = ['android']
+        res.srcDirs = ['android/res']
+        assets.srcDirs = ['android/assets']
+    }
+}
+tasks.register('bundleConverter', Exec) {
+    commandLine 'python3', 'build.py'
+    doLast {
+        project.copy {
+            from 'Converter.html'
+            into 'android/assets'
+        }
+    }
+}
+preBuild.dependsOn bundleConverter

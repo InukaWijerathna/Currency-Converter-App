@@ -1,0 +1,11 @@
+*.p12
+*.jks
+*.keystore
+password
+*.apk
+*.idsig
+Converter.html
+android/assets/
+build/
+.gradle/
+local.properties
