@@ -1,10 +1,8 @@
-# Converter
+# Currency Converter
 
-Part of **Android Suite** — a collection of independent, focused Android applications.
+[Release history](https://github.com/InukaWijerathna/Currency-Converter-App/releases) · Android 8.0 or newer
 
-[Release history](https://github.com/InukaWijerathna/android_Currency-Converter/releases) · Android 8.0 or newer
-
-The source is prepared for v1.3.1; the updated signed APK is not yet published.
+Release v1.3.1 lists `CurrencyConverter-v1.3.1.apk` and `SHA256SUMS.txt`.
 
 Tap any amount to use that currency as the calculator input. The default order is GBP, USD, MYR and LKR. Open **Settings → Add currency** to add more, or tap a currency code to change or remove it.
 
