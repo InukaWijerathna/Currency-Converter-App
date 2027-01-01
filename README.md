@@ -17,3 +17,9 @@ For Android, install Python 3, JDK 17, Android SDK 35 and Gradle 8.9. Set ANDROI
 Release signing credentials are kept outside the repository.
 
 Created by [@InukaWijerathna](https://github.com/InukaWijerathna).
+
+## Copyright and source availability
+
+Copyright © 2027 Inuka Wijerathna. All rights reserved to the original work.
+
+Source code is provided for reference. No open-source license is granted. Third-party components remain subject to their respective licenses.
